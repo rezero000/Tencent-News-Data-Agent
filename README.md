@@ -69,3 +69,4 @@ python api_server.py
 - **AI / Agent:** FastGPT, ChatGLM3-6b, Prompt Engineering, RAG
 - **Backend:** Python 3, Flask, PyODBC, RESTful API
 - **Data / Database:** SQL Server, Text2SQL, Pyecharts
+- **DevOps / Infrastructure:** Docker, docker-compose
