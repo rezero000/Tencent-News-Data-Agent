@@ -1,15 +1,15 @@
-# 🚀 腾讯新闻智能数据运营助手 (Tencent News Data Agent)
+#  模拟腾讯新闻智能数据运营助手 (Tencent News Data Agent)
 
 基于大语言模型 (ChatGLM3) 与 FastGPT 构建的智能化数据查询与运营分析 Agent。本项目通过自然语言交互 (NLI)，实现高精准度的 Text2SQL 转换、自动化图表渲染及业务数据洞察，大幅降低数据运营门槛。
 
-## ✨ 核心亮点 (Core Features)
+##  核心亮点 (Core Features)
 
-- 🧠 **高阶 Text2SQL 引擎**：针对开源小模型进行深度 Prompt Engineering，完美解决模型幻觉与列名捏造问题。支持跨表关联查询、`HAVING` 聚合计算、`DATEADD` 时间窗过滤等复杂分析场景。
-- ⚡️ **毫秒级防抖缓存机制**：在 API 接入层自主研发查询状态缓存（SQL Cache），命中相同语义查询时，将响应延迟从 5000ms+ 骤降至 **10ms** 以内，极大缓解大模型算力压力。
-- 📊 **无缝动态可视化 (Pyecharts)**：打破传统对话机器人纯文本限制，API 侧根据数据维度自动判断并生成交互式 HTML 报表（柱状图/折线图），通过 Markdown 深度链接直达前端渲染。
-- 🛡️ **工业级安全与容错链路**：内置多层异常防御体系。包含：恶意 SQL 语法前置拦截与告警、空查询结果优雅降级（Zero-result Handling）、以及大模型报错自我纠偏机制。
+-  **高阶 Text2SQL 引擎**：针对开源小模型进行深度 Prompt Engineering，完美解决模型幻觉与列名捏造问题。支持跨表关联查询、`HAVING` 聚合计算、`DATEADD` 时间窗过滤等复杂分析场景。
+-  **毫秒级防抖缓存机制**：在 API 接入层自主研发查询状态缓存（SQL Cache），命中相同语义查询时，将响应延迟从 5000ms+ 骤降至 **10ms** 以内，极大缓解大模型算力压力。
+-  **无缝动态可视化 (Pyecharts)**：打破传统对话机器人纯文本限制，API 侧根据数据维度自动判断并生成交互式 HTML 报表（柱状图/折线图），通过 Markdown 深度链接直达前端渲染。
+-  **工业级安全与容错链路**：内置多层异常防御体系。包含：恶意 SQL 语法前置拦截与告警、空查询结果优雅降级（Zero-result Handling）、以及大模型报错自我纠偏机制。
 
-## 🏗️ 系统架构图 (Architecture)
+##  系统架构图 (Architecture)
 
 ```text
 [用户 User] 
@@ -28,7 +28,7 @@
 [动态报表展示 & 数据洞察分析]
 ```
 
-## 📦 快速启动 (Quick Start)
+##  快速启动 (Quick Start)
 
 ### 1. 环境依赖
 确保本地已安装 Python 3.8+，然后执行以下命令安装核心依赖：
@@ -37,7 +37,7 @@ pip install -r requirements.txt
 ```
 
 ### 2. 数据库初始化 (Demo 数据预埋)
-> **📌 架构说明 (Production vs Demo):**
+> ** 架构说明 (Production vs Demo):**
 > * **生产环境：** 真实场景下，新闻点击、用户行为及评论数据通过独立的 ETL 数据管道实时清洗并入库至核心数仓。
 > * **演示环境：** 为保证本项目的独立可运行性，本项目在 `mock_db_init/` 目录下提供了简化版的 DDL 建表脚本（`schema.sql`）与脱敏模拟数据。
 
@@ -50,7 +50,7 @@ python api_server.py
 ```
 服务默认运行在 `http://0.0.0.0:5000`。
 
-## 🎯 典型业务实战场景 (Business Scenarios)
+##  典型业务实战场景 (Business Scenarios)
 
 系统已针对以下 5 大核心运营指标进行对齐与深度测试：
 
@@ -65,7 +65,7 @@ python api_server.py
 5. **综合大盘看板 (自动化可视化触发)**
    - *Query:* "列出所有频道的平均用户停留时长，我需要看整体的对比情况。"
 
-## 🛠️ 技术栈 (Tech Stack)
+##  技术栈 (Tech Stack)
 - **AI / Agent:** FastGPT, ChatGLM3-6b, Prompt Engineering, RAG
 - **Backend:** Python 3, Flask, PyODBC, RESTful API
 - **Data / Database:** SQL Server, Text2SQL, Pyecharts
